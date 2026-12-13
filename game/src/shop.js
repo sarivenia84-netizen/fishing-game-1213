@@ -147,14 +147,14 @@ export class Shop {
     ctx.textAlign = 'left';
     ctx.fillStyle = '#709fa7';
     ctx.font = '900 10px "Trebuchet MS", sans-serif';
-    ctx.fillText('CURRENT EFFECT', x + 20, y + 184);
+    ctx.fillText(level ? `CURRENT TIER ${level} EFFECT` : 'BASE EFFECT', x + 20, y + 184);
     ctx.fillStyle = '#d8f1e7';
     ctx.font = '700 13px "Trebuchet MS", sans-serif';
     this.wrapText(ctx, track.effect(level), x + 20, y + 207, width - 40, 18);
     if (!maxed) {
       ctx.fillStyle = track.color;
       ctx.font = '900 10px "Trebuchet MS", sans-serif';
-      ctx.fillText(`NEXT · TIER ${level + 1}`, x + 20, y + 263);
+      ctx.fillText(`AFTER UPGRADE · TIER ${level + 1}`, x + 20, y + 263);
       ctx.fillStyle = '#d8f1e7';
       ctx.font = '700 13px "Trebuchet MS", sans-serif';
       this.wrapText(ctx, track.effect(level + 1), x + 20, y + 286, width - 40, 18);
@@ -170,10 +170,10 @@ export class Shop {
     ctx.fill();
     ctx.fillStyle = '#7baeb3';
     ctx.font = '700 11px "Trebuchet MS", sans-serif';
-    ctx.fillText(maxed ? 'ALL FIVE TIERS OWNED' : `PRICE FOR TIER ${level + 1}`, x + 30, y + 374);
+    ctx.fillText(maxed ? 'ALL FIVE TIERS OWNED' : `TIER ${level + 1} UPGRADE PRICE`, x + 30, y + 374);
     ctx.fillStyle = maxed ? track.color : '#ffdb68';
     ctx.font = '900 18px "Trebuchet MS", sans-serif';
-    ctx.fillText(maxed ? 'MAXIMUM' : `${price} COINS`, x + 30, y + 394);
+    ctx.fillText(maxed ? 'MAXIMUM' : `${price.toLocaleString()} COINS`, x + 30, y + 394);
 
     const buttonY = y + 418;
     ctx.fillStyle = maxed ? '#285160' : affordable ? (hovered ? '#fff09a' : '#ffda64') : '#244958';

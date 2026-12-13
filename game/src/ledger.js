@@ -58,7 +58,7 @@ export class Ledger {
 
     const heaviest = log.reduce((best, catchItem) => !best || catchItem.weight > best.weight ? catchItem : best, null);
     this.summaryCard(ctx, 50, 110, 262, 'CATCHES', String(log.length), log.length === 1 ? 'fish landed' : 'fish landed', '#62dfcf');
-    this.summaryCard(ctx, 326, 110, 282, 'DAY TOTAL', `${dayTotal}`, 'coins earned', '#ffd35e');
+    this.summaryCard(ctx, 326, 110, 282, 'DAY TOTAL', `${dayTotal.toLocaleString()}c`, 'coins earned today', '#ffd35e');
     this.summaryCard(ctx, 622, 110, 360, 'HEAVIEST CATCH', heaviest ? `${heaviest.weight.toFixed(1)} kg` : '—', heaviest ? heaviest.species.name : 'No fish logged', '#ff9c7c');
     this.summaryCard(ctx, 996, 110, 232, 'SPECIES', String(new Set(log.map(item => item.species.id)).size), 'different kinds', '#c49aff');
 
