@@ -1,5 +1,10 @@
 # REELSHINE BAY
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/sarivenia84-netizen/fishing-game-1213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/sarivenia84-netizen/fishing-game-1213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard)
+
+
 A bright, original, offline 2D fishing game for Chrome. Spend 90-second days casting into a sunny cross-section bay, hook fish across three underwater zones, manage line tension, sell your catches, and build the perfect dockside setup. All art is drawn with Canvas 2D and every sound is synthesized with WebAudio—there are no libraries, asset downloads, or network requests.
 
 ## Run
